@@ -1,0 +1,8 @@
+LIBRARY "windbgInprocMcp"
+EXPORTS
+    DebugExtensionInitialize
+    DebugExtensionUninitialize
+    help
+    mcpserve
+    mcphttpstop
+    mcphttpstatus

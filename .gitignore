@@ -1,0 +1,33 @@
+# C++ / Visual Studio
+extension/build/
+extension/.vs/
+*.user
+*.suo
+*.ipdb
+*.iobj
+*.exp
+*.lib
+*.pdb
+*.ilk
+*.obj
+*.tlog/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Logs (local paths may appear in log lines)
+*.log
+target_mcp/target_mcp.log
+
+# IDE / OS
+.vs/
+.vscode/
+Thumbs.db
+Desktop.ini
